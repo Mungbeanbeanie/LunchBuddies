@@ -1,0 +1,4 @@
+# Ignore clasp credential file
+.clasp.json
+.clasprc.json
+.DS_Store
